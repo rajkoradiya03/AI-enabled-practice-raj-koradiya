@@ -15,3 +15,15 @@
 - User can add note to bookmark for future reference.
 - User can share bookmark with other users.
 - User can delete bookmark or archive bookmark.
+
+## why this feature is needed?
+
+- Google sheet has already search feature but it is not enough to find specific cell or record or range in massive data.
+- Search feature only find cell or record or range based on value but it does not provide quick navigation to that cell or record or range.
+- For better navigation and user experience we need to implement bookmark feature.
+
+## Risks:
+
+- If a bookmark is created for a specific cell and that data is later moved, deleted, or the sheet is renamed, the bookmark will break or point to the wrong data, leading to user confusion and error.
+- If a bookmark points to a "hidden" tab, unauthorized access to that bookmark could grant access to that data, bypassing normal navigation restrictions.
+- Users might treat in-sheet bookmarks as "hidden" or secure, when in reality, they could be easily shared or copied along with the spreadsheet itself.
